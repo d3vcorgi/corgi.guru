@@ -1,0 +1,14 @@
+Options -Multiviews
+RewriteEngine On
+
+# Сам index.php не трогаем вообще
+RewriteRule ^index\.php$ - [L]
+
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+
+# Специально для admin и всего под ним
+RewriteRule ^admin(/.*)?$ index.php?url=admin$1 [L,QSA]
+
+# Всё остальное
+RewriteRule ^(.*)$ index.php?url=$1 [L,QSA]

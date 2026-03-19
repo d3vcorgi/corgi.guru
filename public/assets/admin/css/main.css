@@ -1,0 +1,57 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #16161a;
+    font-family: "Inter", sans-serif;
+}
+
+#error {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+#error img {
+    max-width: 400px;
+}
+
+#error .error-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+#error .error-container h1 {
+    color: #fffffe;
+    font-size: 8em;
+    letter-spacing: 4px;
+    margin: 0;
+    padding: 0;
+}
+
+#error .error-container span {
+    color: #94a1b2;
+    font-size: 1.4em;
+    padding: 0;
+    margin: 0;
+}
+
+#error .error-container a {
+    margin-top: 20px;
+    padding: 8px 12px;
+    font-size: 1em;
+    color: #7f5af0;
+    border: 1px solid #7f5af0;
+    transition: all .6s;
+}
+
+#error .error-container a:hover {
+    border: 1px solid #72757e;
+    color: #72757e;
+}
